@@ -1,1 +1,8 @@
 - Webapp and Phone app interface
+- Utility
+-- Problems we solve h&s: scattered information concerning volunteering.
+-- We will consolidate this data.
+- Make people care about this
+-- Rewards:
+--- Gift cards
+--- 2 year bonus
