@@ -1,0 +1,1 @@
+All details about the app, what it does, how it works, how you can use it, all features, etc.
